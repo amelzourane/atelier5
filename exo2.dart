@@ -10,3 +10,7 @@ void main() {
  on FormatException catch (e) {
   print("Erreur détectée : $e");
   } 
+finally {
+    print("Fin d'opération");
+  }
+}
